@@ -14,33 +14,23 @@
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Pipeline-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-2ecc71?style=for-the-badge)]()
 [![Domain](https://img.shields.io/badge/Domain-Banking%20%7C%20BFSI-0f3460?style=for-the-badge)]()
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Click%20Here-FF4B4B?style=for-the-badge)](https://loan-risk-analysis-system.streamlit.app)
 
 <br>
 
-### 🚀 [CLICK HERE TO TRY THE LIVE APP →](https://loan-risk-analysis-system.streamlit.app)
-#### `https://loan-risk-analysis-system.streamlit.app`
+<div align="center">
 
-<br>
+*✦ Every loan is a calculated bet. &nbsp; This system builds the math behind that bet. ✦*
 
-```
-  Every loan is a calculated bet.
-  This system builds the math behind that bet.
-```
+</div>
 
 <br>
 
 | 🎯 ROC-AUC | 🔁 Recall | 🏦 Records Analyzed | 📊 Risk Tiers | 🖥️ Live App |
 |:---:|:---:|:---:|:---:|:---:|
-| **0.97** | **88%** | **2M+** | **4** | **[Open App ↗](https://loan-risk-analysis-system.streamlit.app)** |
+| **0.97** | **88%** | **2M+** | **4** | **Streamlit** |
 
 </div>
-
----
-
-> ### 🌐 Live Demo
-> **Try the app instantly — no setup, no install, runs directly in your browser:**
-> ## 👉 [loan-risk-analysis-system.streamlit.app](https://loan-risk-analysis-system.streamlit.app)
-> Enter any applicant's details and get an instant risk score, tier classification, and underwriting decision.
 
 ---
 
@@ -66,7 +56,7 @@ This project → Full credit risk pipeline used in real banking environments.
 | **4-Tier Risk Segmentation** | ❌ | ✅ |
 | **Expected Loss Calculation** | ❌ | ✅ |
 | **Precision-Recall Analysis** | ❌ | ✅ |
-| **Interactive Streamlit App** | ❌ | ✅ Live Deployed |
+| **Interactive Streamlit App** | ❌ | ✅ |
 | **Underwriting Recommendations** | ❌ | ✅ |
 | **Credit Domain Terminology** | ❌ | ✅ |
 
@@ -95,7 +85,7 @@ This project → Full credit risk pipeline used in real banking environments.
 
 Credit risk management is the backbone of every bank, NBFC, and fintech company. When a lender approves a loan, they're making a probability judgment — **will this person pay it back?** Getting that judgment wrong, at scale, costs millions.
 
-This project replicates a **production-grade credit risk pipeline** from scratch, covering every stage from raw data to a live deployed prediction app:
+This project replicates a **production-grade credit risk pipeline** from scratch, covering every stage from raw data to a live prediction app:
 
 ```
 📥 Raw Data  →  🔬 EDA  →  ⚙️ Feature Engineering  →  🤖 ML Model
@@ -107,55 +97,49 @@ This project replicates a **production-grade credit risk pipeline** from scratch
 - Assigns a **credit risk score (300–850)** like a real CIBIL / FICO system
 - Segments every applicant into one of **4 risk tiers**
 - Calculates the **Expected Financial Loss** from high-risk loans
-- Provides a **real-time prediction app** deployed and accessible online
+- Provides a **real-time prediction app** for loan officers to use
 
 ---
 
 ## 🖥️ Live Demo — Streamlit App
 
-<div align="center">
+The project includes a fully interactive loan risk assessment app built with Streamlit.
 
-### ✅ The app is live and deployed — no installation needed
-
-| | |
-|:---:|:---:|
-| 🔗 **Live URL** | **[loan-risk-analysis-system.streamlit.app](https://loan-risk-analysis-system.streamlit.app)** |
-| 🛠️ **Run Locally** | `streamlit run app.py` |
-| 📦 **Platform** | Streamlit Community Cloud (Free) |
-
-</div>
+```bash
+streamlit run app.py
+```
 
 **App Features:**
-- 📋 Input form for complete applicant profile — loan details, income, credit history
+- 📋 Input form for complete applicant profile (loan, income, credit history)
 - 🎯 Instant risk score with animated gauge chart (300–850 scale)
 - 📊 Risk factor breakdown bar chart — 6 factors scored individually
-- 📝 Auto-generated underwriter notes with specific red flags highlighted
+- 📝 Auto-generated underwriter notes with specific red flags
 - ✅ Decision output — Auto Approve / Conditional / Manual Review / Reject
-- ⬇️ Downloadable assessment report (CSV) per applicant
-- 📈 Portfolio overview dashboard with historical default data
+- ⬇️ Downloadable PDF-style assessment report per applicant
 
 ```
-┌──────────────────────────────────────────────────────────────────┐
-│  🏦 LOAN RISK INTELLIGENCE SYSTEM                                │
-│  loan-risk-analysis-system.streamlit.app                         │
-├────────────────────────┬─────────────────────────────────────────┤
-│  [Sidebar Inputs]      │  [Results Panel]                        │
-│                        │                                         │
-│  💰 Loan Details       │  🎯 Risk Score Gauge (300–850)          │
-│  • Loan Amount         │  🟢/🟡/🟠/🔴 Decision Banner           │
-│  • Interest Rate       │  📊 Factor Breakdown Chart              │
-│  • Loan Purpose        │  📝 Underwriter Notes                   │
-│                        │                                         │
-│  👤 Applicant Info     │  📄 Full Summary Table                  │
-│  • Annual Income       │  ⬇️  Download Report (CSV)             │
-│  • Employment          │                                         │
-│  • Home Ownership      │                                         │
-│                        │                                         │
-│  📊 Credit Profile     │                                         │
-│  • FICO Score          │                                         │
-│  • Loan Grade / DTI    │                                         │
-│  • Revolving Util.     │                                         │
-└────────────────────────┴─────────────────────────────────────────┘
+╔══════════════════════════════════════════════════════════════════╗
+║       🏦  LOAN RISK INTELLIGENCE SYSTEM                         ║
+║       loan-risk-analysis-system.streamlit.app                   ║
+╠════════════════════════╦═════════════════════════════════════════╣
+║   SIDEBAR INPUTS       ║   RESULTS PANEL                        ║
+║   ─────────────────    ║   ──────────────────────────────────   ║
+║                        ║                                        ║
+║   💰 Loan Details      ║   🎯  Risk Score Gauge  (300–850)      ║
+║   • Loan Amount        ║   🟢 / 🟡 / 🟠 / 🔴  Decision Banner  ║
+║   • Interest Rate      ║   📊  Factor Breakdown Chart           ║
+║   • Loan Purpose       ║   📝  Underwriter Notes & Warnings     ║
+║                        ║   💵  Expected Loss ($)                ║
+║   👤 Applicant Info    ║   📄  Full Application Summary         ║
+║   • Annual Income      ║   ⬇️   Download Report  (CSV)          ║
+║   • Employment         ║                                        ║
+║   • Home Ownership     ║                                        ║
+║                        ║                                        ║
+║   📊 Credit Profile    ║                                        ║
+║   • FICO Score         ║                                        ║
+║   • Loan Grade / DTI   ║                                        ║
+║   • Revolving Util.    ║                                        ║
+╚════════════════════════╩═════════════════════════════════════════╝
 ```
 
 ---
@@ -165,18 +149,21 @@ This project replicates a **production-grade credit risk pipeline** from scratch
 ```
 loan-risk-intelligence/
 │
-├── 📄 loan_risk_analysis.py   ← complete ML pipeline (run this first)
-├── 📄 app.py                  ← Streamlit live prediction app
-├── 📄 requirements.txt        ← all Python dependencies
-├── 📄 README.md               ← you are here
-│
 ├── 📁 data/
-│   └── loan_data.csv          ← download from Kaggle (link in How to Run)
+│   ├── raw/                    ← original dataset from Kaggle
+│   └── processed/              ← cleaned & encoded data
 │
-└── 📁 outputs/                ← auto-generated after running the script
-    ├── 01 → 16 charts (.png)
-    ├── high_risk_applicants.csv
-    └── model_performance_summary.csv
+├── 📁 src/
+│   ├── loan_risk_analysis.py   ← full ML pipeline (main script)
+│   └── app.py                  ← Streamlit prediction app
+│
+├── 📁 outputs/
+│   ├── 01 to 16 charts (.png)  ← all visualizations
+│   ├── high_risk_applicants.csv
+│   └── model_performance_summary.csv
+│
+├── requirements.txt
+└── README.md
 ```
 
 ---
@@ -238,7 +225,6 @@ loan-risk-intelligence/
 | **Machine Learning** | Scikit-learn | Model training, evaluation, tuning |
 | **Imbalance Handling** | imbalanced-learn | SMOTE oversampling |
 | **Web App** | Streamlit | Live prediction interface |
-| **Deployment** | Streamlit Community Cloud | Free hosting |
 | **Version Control** | Git & GitHub | Source control |
 
 ---
@@ -263,7 +249,7 @@ loan-risk-intelligence/
 | Signal | Finding |
 |:---|:---|
 | **Loan Grade** | Grade A & B with FICO > 740 default at under 5% |
-| **Employment** | 10+ year tenure = significantly lower default rate |
+| **Tenure** | 10+ year employment = significantly lower default rate |
 | **Home Ownership** | Mortgage holders default less than renters |
 | **Income Verification** | Verified income applicants default meaningfully less |
 | **Loan Term** | 36-month loans default less than 60-month loans |
@@ -442,11 +428,11 @@ python loan_risk_analysis.py
 ```
 Generates all 16 charts + 2 CSV files automatically.
 
-### Step 5 — Launch the Streamlit app locally
+### Step 5 — Launch the Streamlit app
 ```bash
 streamlit run app.py
 ```
-Opens at `http://localhost:8501` — or use the live version directly at **[loan-risk-analysis-system.streamlit.app](https://loan-risk-analysis-system.streamlit.app)**
+Opens at `http://localhost:8501` in your browser.
 
 ---
 
@@ -463,7 +449,7 @@ Opens at `http://localhost:8501` — or use the live version directly at **[loan
    A model can look great on ROC and still fail in practice.
 
 4. Domain knowledge is what separates a data analyst from a great one.
-   Knowing what LGD, DTI, and FICO mean lets you build something
+   Knowing what LGD, DTI, and FICO mean let you build something
    that looks like real bank analytics — not a student notebook.
 
 5. Expected Loss bridges model output and business decisions.
@@ -475,13 +461,7 @@ Opens at `http://localhost:8501` — or use the live version directly at **[loan
    raw columns because they capture relationships businesses care about.
 ```
 
----
-
 <div align="center">
-
-**🌐 Live App → [loan-risk-analysis-system.streamlit.app](https://loan-risk-analysis-system.streamlit.app)**
-
-<br>
 
 ⭐ **If this project helped you — drop a star. It takes 2 seconds and means a lot.** ⭐
 
@@ -490,6 +470,5 @@ Opens at `http://localhost:8501` — or use the live version directly at **[loan
 ![](https://img.shields.io/badge/Built%20with-Python%20%7C%20Scikit--learn%20%7C%20Streamlit-blue?style=flat-square)
 ![](https://img.shields.io/badge/For-BFSI%20%7C%20MNC%20Interviews-orange?style=flat-square)
 ![](https://img.shields.io/badge/Level-Production%20Ready-brightgreen?style=flat-square)
-![](https://img.shields.io/badge/Deployed-Streamlit%20Cloud-FF4B4B?style=flat-square&logo=streamlit)
 
 </div>
