@@ -1,1 +1,7 @@
-"loan_data.csv" 
+loan_data.csv
+*.csv
+__pycache__/
+*.pyc
+.env
+outputs/
+
