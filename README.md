@@ -120,17 +120,17 @@ streamlit run app.py
 ```
 ╔══════════════════════════════════════════════════════════════════╗
 ║       🏦  LOAN RISK INTELLIGENCE SYSTEM                         ║
-║       loan-risk-analysis-system.streamlit.app                   ║
+║       loan-risk-analysis-system.streamlit.app                    ║
 ╠════════════════════════╦═════════════════════════════════════════╣
 ║   SIDEBAR INPUTS       ║   RESULTS PANEL                        ║
 ║   ─────────────────    ║   ──────────────────────────────────   ║
 ║                        ║                                        ║
-║   💰 Loan Details      ║   🎯  Risk Score Gauge  (300–850)      ║
-║   • Loan Amount        ║   🟢 / 🟡 / 🟠 / 🔴  Decision Banner  ║
+║   💰 Loan Details      ║   🎯  Risk Score Gauge  (300–850)     ║
+║   • Loan Amount        ║   🟢 / 🟡 / 🟠 / 🔴  Decision Banner ║
 ║   • Interest Rate      ║   📊  Factor Breakdown Chart           ║
 ║   • Loan Purpose       ║   📝  Underwriter Notes & Warnings     ║
 ║                        ║   💵  Expected Loss ($)                ║
-║   👤 Applicant Info    ║   📄  Full Application Summary         ║
+║   👤 Applicant Info    ║   📄  Full Application Summary        ║
 ║   • Annual Income      ║   ⬇️   Download Report  (CSV)          ║
 ║   • Employment         ║                                        ║
 ║   • Home Ownership     ║                                        ║
